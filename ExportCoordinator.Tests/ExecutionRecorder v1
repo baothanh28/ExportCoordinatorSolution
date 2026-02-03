@@ -1,0 +1,34 @@
+using System.Collections.Concurrent;
+using System.Collections.Generic;
+using System.Linq;
+
+namespace ExportCoordinator.Tests;
+
+class ExecutionRecorder
+{
+    private readonly List<int> _executed = new();
+    private readonly object _lock = new();
+
+    public void Record(int chunk)
+    {
+        lock (_lock)
+        {
+            _executed.Add(chunk);
+        }
+    }
+
+    public IReadOnlyList<int> Executed => _executed;
+}
+
+public sealed class ExecutionRecorder1
+{
+    private readonly ConcurrentQueue<(string exportId, int chunk)> _records = new();
+
+    public void Record(string exportId, int chunk)
+    {
+        _records.Enqueue((exportId, chunk));
+    }
+
+    public IReadOnlyList<(string exportId, int chunk)> Records
+        => _records.ToList();
+}
