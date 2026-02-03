@@ -1,0 +1,11 @@
+E:\startup\test\ExportCoordinatorSolution\ExportCoordinator\bin\Debug\net8.0\ExportCoordinator.deps.json
+E:\startup\test\ExportCoordinatorSolution\ExportCoordinator\bin\Debug\net8.0\ExportCoordinator.dll
+E:\startup\test\ExportCoordinatorSolution\ExportCoordinator\bin\Debug\net8.0\ExportCoordinator.pdb
+E:\startup\test\ExportCoordinatorSolution\ExportCoordinator\obj\Debug\net8.0\ExportCoordinator.GeneratedMSBuildEditorConfig.editorconfig
+E:\startup\test\ExportCoordinatorSolution\ExportCoordinator\obj\Debug\net8.0\ExportCoordinator.AssemblyInfoInputs.cache
+E:\startup\test\ExportCoordinatorSolution\ExportCoordinator\obj\Debug\net8.0\ExportCoordinator.AssemblyInfo.cs
+E:\startup\test\ExportCoordinatorSolution\ExportCoordinator\obj\Debug\net8.0\ExportCoordinator.csproj.CoreCompileInputs.cache
+E:\startup\test\ExportCoordinatorSolution\ExportCoordinator\obj\Debug\net8.0\ExportCoordinator.dll
+E:\startup\test\ExportCoordinatorSolution\ExportCoordinator\obj\Debug\net8.0\refint\ExportCoordinator.dll
+E:\startup\test\ExportCoordinatorSolution\ExportCoordinator\obj\Debug\net8.0\ExportCoordinator.pdb
+E:\startup\test\ExportCoordinatorSolution\ExportCoordinator\obj\Debug\net8.0\ref\ExportCoordinator.dll
